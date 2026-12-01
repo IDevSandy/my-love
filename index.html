@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff0f6" />
+  <title>A Little Note For You 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true"></div>
+  <button class="music-toggle" id="musicToggle" aria-label="Turn music on or off" title="Music on/off">♫ <span>Music off</span></button>
+  <audio id="loveMusic" loop preload="none">
+    <!-- Add your own royalty-free romantic MP3 as music.mp3 in this folder. -->
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <main>
+    <section class="screen hero active" id="home">
+      <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div>
+      <div class="hero-content">
+        <p class="eyebrow">A tiny corner of the internet, just for you</p>
+        <div class="big-heart" aria-hidden="true"><span>♥</span></div>
+        <h1>Hey, My Favourite<br><em>Person</em> <span class="inline-heart">❤️</span></h1>
+        <p class="subtitle">I know you're angry with me...</p>
+        <p class="small-note">But I made a little something, hoping it might make you smile.</p>
+        <button class="primary-btn" data-next="apology">Please Click Me 🥺 <span>→</span></button>
+      </div>
+      <div class="bottom-hint">made with a little extra love <span>♡</span></div>
+    </section>
+
+    <section class="screen section-screen" id="apology">
+      <div class="section-wrap apology-wrap">
+        <div class="character" aria-label="A cute teddy bear holding a sorry sign">
+          <div class="teddy">
+            <i class="ear left"></i><i class="ear right"></i>
+            <div class="head"><i class="eye left"></i><i class="eye right"></i><i class="muzzle"></i><i class="nose"></i><i class="cheek left"></i><i class="cheek right"></i></div>
+            <div class="body"></div><i class="paw left"></i><i class="paw right"></i>
+          </div>
+          <div class="sorry-sign">SORRY<br><span>♡</span></div>
+          <span class="character-flower">✿</span>
+        </div>
+        <div class="copy-block">
+          <p class="eyebrow">From the bottom of my heart</p>
+          <h2>I'm Really Sorry,<br><em>My Love!</em></h2>
+          <p class="body-copy">I know things aren't okay right now, and I hate knowing that I've hurt you. I never wanted to make you feel bad. You mean so much to me, and I wish I could take back anything that hurt you.</p>
+          <p class="soft-line">Your feelings matter to me. Always. <span>💗</span></p>
+          <button class="text-btn" data-next="special">There's more I want to say <span>↓</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen section-screen special-section" id="special">
+      <div class="section-wrap">
+        <p class="eyebrow">A few little reminders</p>
+        <h2>Why You're So <em>Special</em></h2>
+        <p class="section-intro">In case I don't say it enough...</p>
+        <div class="love-cards">
+          <button class="love-card" style="--delay:0s"><span class="card-icon">☀️</span><strong>Your smile makes my day</strong><small>tap to open ♡</small><span class="card-reveal">Even on my hardest days, your smile feels like sunshine.</span></button>
+          <button class="love-card" style="--delay:.1s"><span class="card-icon">🥰</span><strong>You're my favourite person</strong><small>tap to open ♡</small><span class="card-reveal">Out of everyone in this world, it's still you I'd look for.</span></button>
+          <button class="love-card" style="--delay:.2s"><span class="card-icon">🌷</span><strong>Every moment is special</strong><small>tap to open ♡</small><span class="card-reveal">The ordinary little moments become memories with you.</span></button>
+          <button class="love-card" style="--delay:.3s"><span class="card-icon">🌈</span><strong>Life is better with you</strong><small>tap to open ♡</small><span class="card-reveal">You make my world warmer, brighter, and more beautiful.</span></button>
+        </div>
+        <button class="primary-btn" data-next="game">One tiny question... 💌 <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="screen section-screen game-section" id="game">
+      <div class="section-wrap game-wrap">
+        <div class="game-heart">💗</div>
+        <p class="eyebrow">Be honest with me...</p>
+        <h2>Are you still <em>angry</em> with me?</h2>
+        <p class="section-intro">It's okay. You can tell me. I promise to listen.</p>
+        <div class="game-buttons">
+          <button class="soft-btn" id="yesBtn">YES 😤</button>
+          <button class="primary-btn" id="lessBtn">A LITTLE LESS NOW ❤️</button>
+        </div>
+        <div class="game-response" id="gameResponse" aria-live="polite"></div>
+        <button class="text-btn hidden" id="gameContinue" data-next="promise">Read my little promise <span>↓</span></button>
+      </div>
+    </section>
+
+    <section class="screen section-screen promise-section" id="promise">
+      <div class="section-wrap promise-wrap">
+        <div class="promise-flower">✿</div>
+        <p class="eyebrow">A promise, not just pretty words</p>
+        <h2>A Little <em>Promise</em></h2>
+        <blockquote>I promise to listen more, understand you better, and never take your feelings for granted. I don't want to win an argument. I want us to be happy.</blockquote>
+        <p class="signature">With all my love, <span>♡</span></p>
+        <button class="primary-btn" data-next="letter">I have one last thing for you 💌 <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="screen section-screen letter-section" id="letter">
+      <div class="section-wrap letter-wrap">
+        <p class="eyebrow">A little surprise, sealed with love</p>
+        <h2>Open when you're <em>ready</em></h2>
+        <button class="envelope" id="envelope" aria-label="Open your love letter">
+          <span class="letter-paper">For you, always ♡</span><span class="envelope-back"></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="wax-seal">♥</span>
+        </button>
+        <p class="envelope-hint" id="envelopeHint">Tap the envelope to open your letter</p>
+        <article class="letter-paper-full" id="letterPaper">
+          <p class="letter-greeting">My favourite human,</p>
+          <p>You're not just someone I love. You're someone I choose, every single day. I don't expect everything to become perfect instantly. I just hope you give me a chance to make things better.</p>
+          <p class="letter-love">I LOVE YOU ❤️</p>
+          <p class="letter-sign">Always yours ♡</p>
+        </article>
+        <button class="primary-btn hidden" id="restartBtn">Can We Start Again? 🥺</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="finale" id="finale" aria-hidden="true">
+    <div class="finale-content">
+      <div class="finale-heart">💖</div>
+      <p class="eyebrow">A new page, whenever you're ready</p>
+      <h2>One more hug?<br><em>And a fresh start?</em></h2>
+      <p>No pressure. Just lots of love, patience, and us. ♡</p>
+      <button class="primary-btn" id="closeFinale">Sending you the biggest hug 🤗</button>
+    </div>
+    <div class="confetti-layer" id="confettiLayer"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
